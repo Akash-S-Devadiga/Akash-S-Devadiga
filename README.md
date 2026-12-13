@@ -1,10 +1,6 @@
 <div align="center">
 
-# Akash S Devadiga
-
-### Full Stack Developer · MERN · Java
-
-Information Science & Engineering student building practical web applications
+<img width="100%" src="./header.svg" alt="Akash S Devadiga, Full Stack Developer" />
 
 <a href="https://www.linkedin.com/in/akash-s-devadiga-8b6114372/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://leetcode.com/u/Akash_devadiga/"><img src="https://img.shields.io/badge/LeetCode-1F2937?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
@@ -14,14 +10,21 @@ Information Science & Engineering student building practical web applications
 
 </div>
 
----
+<img width="100%" src="./divider.svg" alt="" />
 
 ## 👋 About Me
 
-- 🎓 **Studying:** Information Science & Engineering at MITE (graduating 2028)
-- 💻 **Building:** web applications with the MERN stack
-- 🌱 **Learning:** MERN, Java and Data Structures & Algorithms
-- 🎯 **Looking for:** Full Stack / Software Developer internships
+```javascript
+const akash = {
+  role: "Full Stack Developer (MERN)",
+  education: "B.E. Information Science & Engineering, MITE (2028)",
+  building: "Web applications with the MERN stack",
+  learning: ["MERN", "Java", "Data Structures & Algorithms"],
+  openTo: "Full Stack / Software Developer internships",
+};
+```
+
+<img width="100%" src="./divider.svg" alt="" />
 
 ## 🚀 Featured Projects
 
@@ -56,80 +59,66 @@ Responsive shopping front end.
 </tr>
 </table>
 
+<img width="100%" src="./divider.svg" alt="" />
+
 ## 🛠️ Tech Stack
 
+<div align="center">
 <table>
 <tr>
 <td><b>Languages</b></td>
-<td>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-</td>
+<td><img src="https://skillicons.dev/icons?i=java,js,ts,c,cpp&theme=dark" alt="Java, JavaScript, TypeScript, C, C++" /></td>
 </tr>
 <tr>
 <td><b>Frontend</b></td>
-<td>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-0F766E?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" />
-</td>
+<td><img src="https://skillicons.dev/icons?i=react,tailwind,html,css&theme=dark" alt="React, Tailwind CSS, HTML, CSS" /></td>
 </tr>
 <tr>
 <td><b>Backend</b></td>
-<td>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/Express-374151?style=flat-square&logo=express&logoColor=white" alt="Express" />
-</td>
+<td><img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js, Express" /></td>
 </tr>
 <tr>
 <td><b>Database</b></td>
-<td>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-</td>
+<td><img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" alt="MongoDB, MySQL" /></td>
 </tr>
 <tr>
 <td><b>Tools</b></td>
-<td>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
-</td>
+<td><img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" alt="Git, GitHub, VS Code, Postman" /></td>
 </tr>
 </table>
+</div>
+
+<img width="100%" src="./divider.svg" alt="" />
 
 ## 📜 Certifications
 
-- Developing Back-End Apps with Node.js and Express – IBM (2026)
-- Advanced React – Meta (2026)
-- Programming with Java – Amazon (2026)
+<div align="center">
+
+| Certification | Issued by | Year |
+|:---|:---:|:---:|
+| Developing Back-End Apps with Node.js and Express | **IBM** | 2026 |
+| Advanced React | **Meta** | 2026 |
+| Programming with Java | **Amazon** | 2026 |
+
+</div>
+
+<img width="100%" src="./divider.svg" alt="" />
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Akash-S-Devadiga&theme=github" alt="GitHub stats" />
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Akash-S-Devadiga&theme=github" alt="Top languages" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Akash-S-Devadiga&theme=tokyonight" alt="GitHub stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Akash-S-Devadiga&theme=tokyonight" alt="Top languages" />
 </p>
 <p align="center">
-  <img height="180" src="https://streak-stats.demolab.com/?user=Akash-S-Devadiga&theme=default" alt="GitHub streak" />
+  <img height="180" src="https://streak-stats.demolab.com/?user=Akash-S-Devadiga&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
-## 🐍 Contribution Snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-S-Devadiga/Akash-S-Devadiga/output/github-snake-dark.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/Akash-S-Devadiga/Akash-S-Devadiga/output/github-snake.svg" alt="Snake animation eating my GitHub contributions" />
-</picture>
-
----
+<img width="100%" src="./divider.svg" alt="" />
 
 <div align="center">
 
-<i>"Talk is cheap. Show me the code."</i><br/>
-<b>— Linus Torvalds</b>
+<i>"Any fool can write code that a computer can understand.<br/>Good programmers write code that humans can understand."</i><br/>
+<b>— Martin Fowler</b>
 
 </div>
