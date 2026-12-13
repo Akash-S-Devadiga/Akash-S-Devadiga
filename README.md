@@ -1,106 +1,135 @@
-<!-- Header banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0B1220,50:1E3A8A,100:06B6D4&text=Akash%20S%20Devadiga&fontColor=FFFFFF&fontSize=50&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20MERN%20%7C%20Java&descColor=BAE6FD&descSize=20&descAlignY=60&animation=fadeIn" width="100%" />
-<!-- Typing animation -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&center=true&vCenter=true&duration=2800&pause=800&color=38BDF8&size=24&width=760&height=60&lines=Aspiring+Full+Stack+Developer;MERN+Stack+%7C+Java+%7C+DSA;Building+clean%2C+scalable+web+applications;Learning+and+shipping+every+day" alt="Typing animation" />
-</p>
-<!-- Social links -->
-<p align="center">
-  <a href="https://www.linkedin.com/in/akash-s-devadiga-8b6114372/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/Akash_devadiga/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <a href="mailto:akashdevadiga33@gmail.com"><img src="https://img.shields.io/badge/akashdevadiga33%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<div align="center">
 
+# Akash S Devadiga
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+### Full Stack Developer · MERN · Java
 
+Information Science & Engineering student building practical web applications
 
-## 🚀 About Me
+<a href="https://www.linkedin.com/in/akash-s-devadiga-8b6114372/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/Akash_devadiga/"><img src="https://img.shields.io/badge/LeetCode-1F2937?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
+<a href="mailto:akashdevadiga33@gmail.com"><img src="https://img.shields.io/badge/Email-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-- 🎓 Information Science & Engineering Student
-- 🌱 Currently learning **MERN Stack Development**
-- ☕ Learning and practicing **Java**
-- ⚙️ Familiar with C / C++
-- 📚 Improving **Data Structures & Algorithms**
-- 🔐 Exploring Authentication & Secure Web Applications
-- 🎯 Aspiring **Full Stack Developer**
+<img src="https://komarev.com/ghpvc/?username=Akash-S-Devadiga&label=Profile+views&color=2563EB&style=flat-square" alt="Profile views" />
 
+</div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+---
 
+## 👋 About Me
 
-## 💻 Technology Stack
+- 🎓 **Studying:** Information Science & Engineering at MITE (graduating 2028)
+- 💻 **Building:** web applications with the MERN stack
+- 🌱 **Learning:** MERN, Java and Data Structures & Algorithms
+- 🎯 **Looking for:** Full Stack / Software Developer internships
 
-### 👨‍💻 Languages
-<p align="center">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-</p>
+## 🚀 Featured Projects
 
-### 🎨 Frontend
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### ⚙️ Backend & Database
-<p align="center">
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-</p>
+### 🏥 ClinicFlow
+Multi-clinic patient registration and queue management platform.
 
-### 🛠️ Tools
-<p align="center">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-</p>
+- Patient, doctor and clinic admin access
+- Concurrency-safe token queue
+- Doctor availability engine
+- Leaflet map views
 
+`MongoDB` `Express` `React` `Node.js`
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+</td>
+<td width="50%" valign="top">
 
+### 🛒 E-Commerce Website
+Responsive shopping front end.
 
-## 📖 Currently Learning
+- Product listing
+- Category filtering
+- Shopping cart
+- Client-side routing
 
-<p align="center">
-  <b>MERN Stack Development</b>
-  &nbsp; • &nbsp;
-  <b>Java</b>
-  &nbsp; • &nbsp;
-  <b>Data Structures & Algorithms</b>
-</p>
+`React` `Tailwind CSS` `React Router` `Context API`
 
+</td>
+</tr>
+</table>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+## 🛠️ Tech Stack
+
+<table>
+<tr>
+<td><b>Languages</b></td>
+<td>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+</td>
+</tr>
+<tr>
+<td><b>Frontend</b></td>
+<td>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-0F766E?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" />
+</td>
+</tr>
+<tr>
+<td><b>Backend</b></td>
+<td>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express-374151?style=flat-square&logo=express&logoColor=white" alt="Express" />
+</td>
+</tr>
+<tr>
+<td><b>Database</b></td>
+<td>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+</td>
+</tr>
+<tr>
+<td><b>Tools</b></td>
+<td>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
+</td>
+</tr>
+</table>
+
+## 📜 Certifications
+
+- Developing Back-End Apps with Node.js and Express – IBM (2026)
+- Advanced React – Meta (2026)
+- Programming with Java – Amazon (2026)
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Akash-S-Devadiga&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Akash-S-Devadiga&theme=tokyonight&hide_border=true" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Akash-S-Devadiga&theme=github" alt="GitHub stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Akash-S-Devadiga&theme=github" alt="Top languages" />
 </p>
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akash-S-Devadiga&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="180" src="https://streak-stats.demolab.com/?user=Akash-S-Devadiga&theme=default" alt="GitHub streak" />
 </p>
 
+## 🐍 Contribution Snake
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-S-Devadiga/Akash-S-Devadiga/output/github-snake-dark.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/Akash-S-Devadiga/Akash-S-Devadiga/output/github-snake.svg" alt="Snake animation eating my GitHub contributions" />
+</picture>
 
+---
 
-## 💭 Quote
+<div align="center">
 
-<p align="center">
-  <i>"Consistency beats talent when talent isn't consistent."</i>
-</p>
+<i>"Talk is cheap. Show me the code."</i><br/>
+<b>— Linus Torvalds</b>
 
-
-<p align="center">
-  ⭐ <b>Thanks for visiting my profile!</b> ⭐<br/>
-  <b>Happy Coding 🚀</b>
-</p>
+</div>
